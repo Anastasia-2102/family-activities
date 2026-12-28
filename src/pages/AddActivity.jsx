@@ -70,7 +70,7 @@ function AddActivity({ reload }) {
                     onChange={(event) => setDate(event.target.value)}
                     required
                 />
-                <button type="submit">Add Activity</button>
+                <button type="submit" disabled={activityName.trim().length === 0}>Add Activity</button>
             </form>
 
         </main>
