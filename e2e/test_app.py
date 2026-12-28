@@ -32,3 +32,8 @@ def test_add_activity_requires_fields(page: Page):
     expect(add).to_be_disabled()
     page.get_by_role("textbox").first.fill("Pie")
     expect(add).to_be_enabled()
+
+
+def test_browser_tab_title(page: Page):
+    page.goto("http://localhost:5173/")
+    expect(page).to_have_title("Family Activities Planner")
